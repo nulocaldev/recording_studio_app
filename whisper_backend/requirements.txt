@@ -1,0 +1,29 @@
+
+# Whisper AI Backend Dependencies
+# Core Framework
+flask==2.3.3
+flask-cors==4.0.0
+gunicorn==21.2.0
+
+# AI & Audio Processing
+openai-whisper==20231117
+torch==2.1.0
+torchaudio==2.1.0
+transformers==4.35.0
+
+# Audio Processing
+numpy==1.24.3
+soundfile==0.12.1
+librosa==0.10.1
+
+# Utilities
+requests==2.31.0
+python-multipart==0.0.6
+werkzeug==2.3.7
+
+# Optional: Performance optimization
+numba==0.58.1
+
+# Development (optional)
+pytest==7.4.3
+pytest-flask==1.3.0
